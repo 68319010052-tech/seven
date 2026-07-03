@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sidebar Example</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+.container{
+    display:flex;
+    max-width:1200px;
+    margin:30px auto;
+    gap:20px;
+}
+
+.sidebar{
+    width:320px;
+}
+
+.content{
+    flex:1;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+}
+
+.widget{
+    background:#fff;
+    margin-bottom:20px;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.widget h3{
+    color:#2196F3;
+    margin-bottom:15px;
+    border-left:5px solid #2196F3;
+    padding-left:10px;
+}
+
+/* ข่าว */
+.news li{
+    list-style:none;
+    padding:8px 0;
+    border-bottom:1px solid #ddd;
+}
+
+.news li:last-child{
+    border:none;
+}
+
+/* หมวดหมู่ */
+.category li{
+    list-style:none;
+    padding:10px;
+    background:#f8f8f8;
+    margin-bottom:8px;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.category li:hover{
+    background:#2196F3;
+    color:#fff;
+    cursor:pointer;
+}
+
+/* Tags */
+.tags span{
+    display:inline-block;
+    background:#2196F3;
+    color:#fff;
+    padding:6px 12px;
+    margin:5px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+/* สินค้า */
+.product{
+    display:flex;
+    align-items:center;
+    margin-bottom:12px;
+}
+
+.product img{
+    width:60px;
+    height:60px;
+    border-radius:8px;
+    margin-right:10px;
+}
+
+.product p{
+    font-size:14px;
+}
+
+/* เมนูลัด */
+.quick-menu a{
+    display:block;
+    padding:10px;
+    margin-bottom:8px;
+    background:#4CAF50;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.quick-menu a:hover{
+    background:#388E3C;
+}
+
+/* ปฏิทิน */
+.calendar{
+    text-align:center;
+}
+
+.calendar table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.calendar th{
+    background:#2196F3;
+    color:white;
+    padding:8px;
+}
+
+.calendar td{
+    border:1px solid #ddd;
+    padding:8px;
+}
+
+.today{
+    background:#FF9800;
+    color:white;
+    font-weight:bold;
+}
+
+/* Banner */
+.banner{
+    background:linear-gradient(45deg,#ff9800,#ff5722);
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:10px;
+}
+
+.banner h2{
+    margin-bottom:10px;
+}
+
+.banner button{
+    padding:10px 20px;
+    border:none;
+    background:white;
+    color:#ff5722;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.banner button:hover{
+    background:#ffe0b2;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+.sidebar{
+    width:100%;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="sidebar">
+
+    <!-- ข่าวล่าสุด -->
+    <div class="widget">
+        <h3><i class="fa-solid fa-newspaper"></i> ข่าวล่าสุด</h3>
+        <ul class="news">
+            <li>เปิดรับสมัครนักศึกษาใหม่</li>
+            <li>อบรมการสร้างเว็บไซต์ HTML/CSS</li>
+            <li>ประกาศผลการแข่งขัน Coding</li>
+            <li>กิจกรรมจิตอาสาประจำเดือน</li>
+        </ul>
+    </div>
+
+    <!-- หมวดหมู่ -->
+    <div class="widget">
+        <h3><i class="fa-solid fa-folder"></i> หมวดหมู่</h3>
+        <ul class="category">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+        </ul>
+    </div>
+
+    <!-- Tags -->
+    <div class="widget">
+        <h3><i class="fa-solid fa-tags"></i> Tags</h3>
+        <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Bootstrap</span>
+            <span>PHP</span>
+            <span>MySQL</span>
+        </div>
+    </div>
+
+    <!-- สินค้ายอดนิยม -->
+    <div class="widget">
+        <h3><i class="fa-solid fa-star"></i> สินค้ายอดนิยม</h3>
+
+        <div class="product">
+            <img src="https://picsum.photos/60?1">
+            <p>เมาส์เกมมิ่ง RGB</p>
+        </div>
+
+        <div class="product">
+            <img src="https://picsum.photos/60?2">
+            <p>คีย์บอร์ด Mechanical</p>
+        </div>
+
+        <div class="product">
+            <img src="https://picsum.photos/60?3">
+            <p>หูฟังไร้สาย</p>
+        </div>
+
+    </div>
+
+    <!-- เมนูลัด -->
+    <div class="widget">
+        <h3><i class="fa-solid fa-link"></i> เมนูลัด</h3>
+
+        <div class="quick-menu">
+            <a href="#">หน้าแรก</a>
+            <a href="#">เกี่ยวกับเรา</a>
+            <a href="#">บริการ</a>
+            <a href="#">บทความ</a>
+            <a href="#">ติดต่อเรา</a>
+        </div>
+    </div>
+
+    <!-- ปฏิทิน -->
+    <div class="widget">
+        <h3><i class="fa-solid fa-calendar"></i> ปฏิทิน</h3>
+
+        <div class="calendar">
+
+        <table>
+        <tr>
+            <th>อา</th>
+            <th>จ</th>
+            <th>อ</th>
+            <th>พ</th>
+            <th>พฤ</th>
+            <th>ศ</th>
+            <th>ส</th>
+        </tr>
+
+        <tr>
+            <td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td>
+        </tr>
+
+        <tr>
+            <td>6</td><td>7</td><td>8</td><td>9</td><td class="today">10</td><td>11</td><td>12</td>
+        </tr>
+
+        <tr>
+            <td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td>
+        </tr>
+
+        </table>
+
+        </div>
+
+    </div>
+
+    <!-- Banner -->
+    <div class="widget">
+        <div class="banner">
+            <h2>📢 โปรโมชั่น</h2>
+            <p>สมัครเรียนวันนี้ ลด 20%</p>
+            <button>ดูรายละเอียด</button>
+        </div>
+    </div>
+
+</div>
+
+<div class="content">
+    <h1>เนื้อหาหลักของเว็บไซต์</h1>
+    <br>
+    <p>
+        ส่วนนี้เป็นพื้นที่สำหรับแสดงบทความ ข่าวสาร หรือข้อมูลหลักของเว็บไซต์
+        โดย Sidebar จะแสดงข้อมูลเพิ่มเติมทางด้านซ้าย
+    </p>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+/* พื้นหลัง */
+body{
+    background:#eef8ff;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* Sidebar */
+.sidebar{
+    width:320px;
+}
+
+/* กล่องแต่ละส่วน */
+.widget{
+    background:#ffffff;
+    margin-bottom:20px;
+    padding:18px;
+    border-radius:18px;
+    border:1px solid #d7ecff;
+    box-shadow:0 8px 20px rgba(132,190,255,.25);
+    transition:.3s;
+}
+
+.widget:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 28px rgba(132,190,255,.35);
+}
+
+/* หัวข้อ */
+.widget h3{
+    color:#4da6ff;
+    border-left:6px solid #8fd3ff;
+    padding-left:10px;
+    margin-bottom:15px;
+}
+
+/* ข่าวล่าสุด */
+.news li{
+    list-style:none;
+    padding:10px;
+    margin-bottom:8px;
+    border-radius:8px;
+    background:#f4fbff;
+    transition:.3s;
+}
+
+.news li:hover{
+    background:#dff3ff;
+}
+
+/* หมวดหมู่ */
+.category li{
+    list-style:none;
+    padding:10px;
+    margin-bottom:8px;
+    background:#edf8ff;
+    border-radius:10px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.category li:hover{
+    background:#8fd3ff;
+    color:white;
+}
+
+/* Tags */
+.tags span{
+    display:inline-block;
+    background:#b7e4ff;
+    color:#006699;
+    padding:7px 14px;
+    margin:5px;
+    border-radius:30px;
+    font-size:14px;
+    transition:.3s;
+}
+
+.tags span:hover{
+    background:#66c7ff;
+    color:white;
+}
+
+/* สินค้า */
+.product{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:12px;
+}
+
+.product img{
+    width:60px;
+    height:60px;
+    border-radius:12px;
+}
+
+.product p{
+    color:#4d6d85;
+}
+
+/* เมนูลัด */
+.quick-menu a{
+    display:block;
+    text-decoration:none;
+    background:#b7e4ff;
+    color:#005f99;
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.quick-menu a:hover{
+    background:#6ecbff;
+    color:white;
+}
+
+/* ปฏิทิน */
+.calendar table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.calendar th{
+    background:#8fd3ff;
+    color:white;
+    padding:10px;
+}
+
+.calendar td{
+    border:1px solid #d8efff;
+    text-align:center;
+    padding:8px;
+}
+
+.today{
+    background:#66c7ff;
+    color:white;
+    font-weight:bold;
+}
+
+/* Banner */
+.banner{
+    background:linear-gradient(135deg,#c9ecff,#8fd3ff);
+    color:#004d80;
+    text-align:center;
+    padding:25px;
+    border-radius:18px;
+}
+
+.banner h2{
+    margin-bottom:10px;
+}
+
+.banner p{
+    margin-bottom:15px;
+}
+
+.banner button{
+    background:white;
+    color:#2196F3;
+    border:none;
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.banner button:hover{
+    background:#2196F3;
+    color:white;
+}
+
+/* เนื้อหาหลัก */
+.content{
+    flex:1;
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(132,190,255,.2);
+}
